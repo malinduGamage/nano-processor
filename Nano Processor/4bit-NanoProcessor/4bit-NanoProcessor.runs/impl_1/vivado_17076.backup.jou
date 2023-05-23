@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Tue May 23 04:25:47 2023
+# Process ID: 17076
+# Current directory: D:/UOM/Semester 2/Computer Organization and Digital Design/Labs/Lab9/4bit-NanoProcessor/4bit-NanoProcessor.runs/impl_1
+# Command line: vivado.exe -log Reg_4.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Reg_4.tcl -notrace
+# Log file: D:/UOM/Semester 2/Computer Organization and Digital Design/Labs/Lab9/4bit-NanoProcessor/4bit-NanoProcessor.runs/impl_1/Reg_4.vdi
+# Journal file: D:/UOM/Semester 2/Computer Organization and Digital Design/Labs/Lab9/4bit-NanoProcessor/4bit-NanoProcessor.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source Reg_4.tcl -notrace
