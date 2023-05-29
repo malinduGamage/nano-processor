@@ -46,7 +46,7 @@ type rom_type is array (0 to 7) of std_logic_vector(11 downto 0);
                                 "110010000111",--4rom address 100
                                 "110000000011",--5rom address 101
                                 "110000000111",--6rom address 110
-                                "110000000001" --7rom address 111
+                                "110000000000" --7rom address 111
                                 );
 
 begin
