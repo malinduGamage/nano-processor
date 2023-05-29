@@ -83,7 +83,7 @@ begin
         EN => DecodedEN(0),
         CLR => CLR,
         CLK => CLK,
-        Q => O0
+        Q => "0000" -- Set R0 to zero
     );
     
     Reg_4_1 : Reg_4

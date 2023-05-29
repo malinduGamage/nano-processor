@@ -2,7 +2,7 @@
 -- Company: 
 -- Engineer: 
 -- 
--- Create Date: 03/14/2023 02:02:18 PM
+-- Create Date: 05/28/2023 10:12:29 AM
 -- Design Name: 
 -- Module Name: HA - Behavioral
 -- Project Name: 
@@ -40,8 +40,9 @@ end HA;
 
 architecture Behavioral of HA is
 
+
 begin
     S <= A XOR B;
     C <= A AND B;
-
+    
 end Behavioral;
