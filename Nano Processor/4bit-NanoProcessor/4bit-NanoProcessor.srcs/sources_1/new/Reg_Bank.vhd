@@ -83,7 +83,7 @@ begin
         EN => DecodedEN(0),
         CLR => CLR,
         CLK => CLK,
-        Q => O0
+        Q => O0 -- Set R0 to zero
     );
     
     Reg_4_1 : Reg_4
@@ -145,11 +145,11 @@ begin
         D => D,
         EN => DecodedEN(7),
         CLR => CLR,
-        CLK => CLK,
-        Q => O7
+        CLK => CLK
+        
     );
     
- 
+ O7<="0000";
 
 
 end Behavioral;
