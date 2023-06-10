@@ -38,68 +38,77 @@ end TB_D_FF;
 architecture Behavioral of TB_D_FF is
 
 component D_FF
-    port(D, Res, Clk: IN STD_LOGIC;
-    Q, Qbar: OUT STD_LOGIC);
+    Port ( D : in STD_LOGIC;
+           Clk : in STD_LOGIC;
+           Clr : in STD_LOGIC;
+           En : in STD_LOGIC;
+           Q : out STD_LOGIC);
 end component;
 
-signal D, Res, Clk: STD_LOGIC;
-signal Q, Qbar: STD_LOGIC;
+signal D,Clr,En: STD_LOGIC;
+signal Q: STD_LOGIC;
+signal Clk:STD_LOGIC:='0';
 
 begin
 UUT: D_FF PORT MAP(
    D => D,
-   Res => Res,
+   Clr => Clr,
    Clk => Clk,
-   Q => Q,
-   Qbar => Qbar
+   En => En,
+   Q => Q
 );
 
 process
 begin
+wait for 50 ns;
+Clk <= not Clk;
 
-    Clk <= '0';
+end process;
+
+process
+begin
+    En <= '1';
     D <= '0';
-    Res <= '0';
-    wait for 100ns;
+    Clr <= '0';
+    wait for 50ns;
     
-    Clk <= '1';
     D <= '0';
-    Res <= '0';
-    wait for 100ns;
+    Clr <= '0';
+    wait for 50ns;
     
-    Clk <= '0';
+
     D <= '0';
-    Res <= '1';
-    wait for 100ns;
+    Clr <= '1';
+    wait for 50ns;
     
-    Clk <= '1';
+ 
     D <= '0';
-    Res <= '1';
-    wait for 100ns;
+    Clr <= '1';
+    wait for 50ns;
    
-    Clk <= '0';
+
     D <= '1';
-    Res <= '0';
-    wait for 100ns;
+    Clr <= '0';
+    wait for 50ns;
     
-    Clk <= '1';
+
     D <= '1';
-    Res <= '0';
-    wait for 100ns;
+    Clr <= '0';
+    wait for 50ns;
     
-    Clk <= '0';
+
     D <= '1';
-    Res <= '1';
-    wait for 100ns;
+    Clr <= '1';
+    wait for 50ns;
     
-    Clk <= '1';
+
     D <= '1';
-    Res <= '1';
-    wait for 100ns;
+    Clr <= '1';
+    wait for 50ns;
     
-    Clk <= '0';
     D <= '0';
-    Res <= '0';   
+    Clr <= '0';   
+    
     
     wait;
     
