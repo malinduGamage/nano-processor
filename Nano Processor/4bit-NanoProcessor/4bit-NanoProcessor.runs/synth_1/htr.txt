@@ -6,4 +6,4 @@ REM          to be invoked for Vivado to track run status.
 REM Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 REM
 
-vivado -log Decoder_3_to_8.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Decoder_3_to_8.tcl
+vivado -log Nano_Processor_4bit.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Nano_Processor_4bit.tcl
