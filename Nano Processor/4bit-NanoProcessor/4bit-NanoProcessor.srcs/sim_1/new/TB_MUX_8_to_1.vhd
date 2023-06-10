@@ -45,10 +45,10 @@ END COMPONENT;
 
 signal S: STD_LOGIC_VECTOR(2 downto 0);
 signal I : STD_LOGIC_VECTOR(7 downto 0);
-signal EN: STD_LOGIC;
+
 signal Y: STD_LOGIC;
 
-signal delay : time := 20ns;
+signal delay : time := 50ns;
 
 begin
 
@@ -134,126 +134,6 @@ begin
     wait for delay;
     
     
-    EN <= '0';
-    
-    
-    I <= "00000001";
-    S <= "000";
-    wait for delay;
-    
-    I <= "11111110";
-    S <= "000";
-    wait for delay;
-    
-    
-    I <= "00000010";
-    S <= "001";
-    wait for delay;
-    
-    I <= "11111101";
-    S <= "001";
-    wait for delay;
-    
-    
-    I <= "00000100";
-    S <= "010";
-    wait for delay;
-    
-    I <= "11111011";
-    S <= "010";
-    wait for delay;
-    
-       
-    I <= "00001000";
-    S <= "011";
-    wait for delay;
-    
-    I <= "11110111";
-    S <= "011";
-    wait for delay;
-    
-    
-    I <= "00010000";
-    S <= "100";
-    wait for delay;
-    
-    I <= "11101111";
-    S <= "100";
-    wait for delay;
-    
-    
-    I <= "00100000";
-    S <= "101";
-    wait for delay;
-    
-    I <= "11011111";
-    S <= "101";
-    wait for delay;
-    
-    I <= "01000000";
-    S <= "110";
-    wait for delay;
-    
-    I <= "10111111";
-    S <= "110";
-    wait for delay;
-    
-    I <= "10000000";
-    S <= "111";
-    wait for delay;
-    
-    I <= "01111111";
-    S <= "111";
-    wait for delay;
-
-    
-    I <= "00000000";
-    S <= "000";
-    wait for 2*delay;
-    
-    -- index number = 210483T
-    -- Corresponding binary value = 110011011000110011
-    -- Last eight bits = 00110011
-    
-    I <= "00110011";
-    EN <= '1';
-    
-    S <= "000";
-    wait for delay;
-    S <= "001";
-    wait for delay;
-    S <= "010";
-    wait for delay;
-    S <= "011";
-    wait for delay;
-    S <= "100";
-    wait for delay;
-    S <= "101";
-    wait for delay;
-    S <= "110";
-    wait for delay;
-    S <= "111";
-    wait for delay;
-    
-    EN <= '0';
-    
-    S <= "000";
-    wait for delay;
-    S <= "001";
-    wait for delay;
-    S <= "010";
-    wait for delay;
-    S <= "011";
-    wait for delay;
-    S <= "100";
-    wait for delay;
-    S <= "101";
-    wait for delay;
-    S <= "110";
-    wait for delay;
-    S <= "111";
-    wait for delay;
-
     wait;
 
 end process;
