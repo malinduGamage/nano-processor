@@ -33,10 +33,11 @@ use IEEE.STD_LOGIC_1164.ALL;
 
 entity D_FF is
     Port ( D : in STD_LOGIC;
-           Res : in STD_LOGIC;
            Clk : in STD_LOGIC;
-           Q : out STD_LOGIC;
-           Qbar : out STD_LOGIC);
+           Clr : in STD_LOGIC;
+           En : in STD_LOGIC;
+           Q : out STD_LOGIC);
+           
 end D_FF;
 
 architecture Behavioral of D_FF is
@@ -44,18 +45,15 @@ architecture Behavioral of D_FF is
 begin
 
 process (Clk) begin
-    
-    if (rising_edge(Clk)) then  --Check for rising-edge of clock pulz
-        if Res= '1' then        --Clear output if reset is high
-            Q  <=  '0';
-            Qbar <=  '1';
-         
-        else                    --Else output is same as input
-            Q  <= D;
-            Qbar <= not D; 
-        end if;
-    end if;
-    
+        if (Clr='1') then
+            Q <='0';
+        else
+            if (rising_edge(Clk)) then  --Check for rising-edge of clock pulz
+                if(En='1') then                       
+                    Q  <= D; 
+                end if;
+            end if;
+       end if; 
 end process; 
 
 end Behavioral;

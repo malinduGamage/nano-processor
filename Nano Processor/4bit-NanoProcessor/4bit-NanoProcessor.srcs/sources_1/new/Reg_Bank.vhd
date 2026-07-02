@@ -61,7 +61,6 @@ architecture Behavioral of Reg_Bank is
     component Decoder_3_to_8
     port (
         I : in STD_LOGIC_VECTOR (2 downto 0);
-        EN : in STD_LOGIC;
         Y : out STD_LOGIC_VECTOR (7 downto 0));
     end component;
 
@@ -73,7 +72,6 @@ begin
     Decoder_3_to_8_1 : Decoder_3_to_8
     port map(
         I => EN,
-        EN => '1',
         Y => DecodedEN
     );
     
@@ -82,8 +80,8 @@ begin
         D => D,
         EN => DecodedEN(0),
         CLR => CLR,
-        CLK => CLK,
-        Q => O0
+        CLK => CLK
+        --Q => O0 -- Set R0 to zero
     );
     
     Reg_4_1 : Reg_4
@@ -149,7 +147,7 @@ begin
         Q => O7
     );
     
- 
+ O0<="0000";
 
 
 end Behavioral;

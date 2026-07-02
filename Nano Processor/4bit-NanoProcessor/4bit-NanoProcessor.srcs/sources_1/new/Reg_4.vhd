@@ -47,46 +47,47 @@ architecture Behavioral of Reg_4 is
  component D_FF
     port (
         D : in STD_LOGIC;
-        Res: in STD_LOGIC;
         Clk : in STD_LOGIC;
-        Q : out STD_LOGIC;
-        Qbar : out STD_LOGIC);
+        Clr : in STD_LOGIC;
+        En : in STD_LOGIC;
+        Q : out STD_LOGIC);
     end component;
  
 signal D_IN : std_logic_vector(3 downto 0);   
+signal EN_CLOCK : std_logic;
 
 begin
 
-D_IN(0) <= D(0) AND EN ;
-D_IN(1) <= D(1) AND EN ;
-D_IN(2) <= D(2) AND EN ;
-D_IN(3) <= D(3) AND EN ;
 
     D_FF0 : D_FF
     port map (
-        D => D_IN(0),
-        Res => CLR,
+        D => D(0),
+        En => EN,
+        Clr => CLR,
         Clk => CLK,
         Q => Q(0));
         
     D_FF1 : D_FF
     port map (
-        D => D_IN(1),
-        Res => CLR,
+        D => D(1),
+        En => EN,
+        Clr => CLR,
         Clk => CLK,
         Q => Q(1));
         
     D_FF2 : D_FF
     port map (
-        D => D_IN(2),
-        Res => CLR,
+        D => D(2),
+        En => EN,
+        Clr => CLR,
         Clk => CLK,
         Q => Q(2));
         
     D_FF3 : D_FF
     port map (
-        D => D_IN(3),
-        Res => CLR,
+        D => D(3),
+        En => EN,
+        Clr => CLR,
         Clk => CLK,
         Q => Q(3));
         
